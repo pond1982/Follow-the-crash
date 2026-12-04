@@ -71,7 +71,7 @@ A single HTML file, no framework, no build. Everything is plain HTML + inline CS
 - **Dark only, single token set.** `color-scheme: dark` is declared at `:root`. Every color passes WCAG AA contrast against its intended surface.
 - **Fonts** load from Google Fonts for convenience. For production, self-host the Thai + Latin subsets at weights 400 / 500 — roughly 80KB total versus ~250KB from the CDN waterfall.
 
-See [`STYLE_GUIDE.md`](./STYLE_GUIDE.md) for the full design system — color tokens, type scale, spacing, component patterns. It's the reference doc for building the sibling stories on the same template.
+The live map is at [Follow the Crashes](./follow-the-crashes.html). The single HTML file includes its color tokens, type scale, spacing, and component styles.
 
 ## Roadmap
 
